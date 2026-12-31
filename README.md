@@ -75,9 +75,9 @@ User Story 6: Update Student Details
 -Then: The system should save the updated information.
 
 User Story 7: Delete Student 
--Given: A student record exists in the system.
--When: The admin selects the delete option.
--Then: The system should remove the selected student record after confirmation.
+- Given: A student record exists in the system.
+- When: The admin selects the delete option.
+- Then: The system should remove the selected student record after confirmation.
 
 User Story 8:Publish Result
 - Given: The examination results have been entered and verified.

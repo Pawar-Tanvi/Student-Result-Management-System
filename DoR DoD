@@ -13,7 +13,8 @@
 - System security and user authentication requirements should be defined.
 
 
-## Definition of Done (DoD) – Student Result Management System
+## Definition of Done (DoD) – Student Result Management System 
+
 - All planned features of the system should be successfully developed.
 - Student, Admin, and Teacher login functionality should work properly.
 - Student records should be added, updated, and deleted successfully.

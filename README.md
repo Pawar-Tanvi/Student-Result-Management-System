@@ -83,7 +83,7 @@ User Story 8:Publish Result
 - Given: The examination results have been entered and verified.
 - When: The admin clicks on the publish result button.
 - Then: The system should make the results available to students.
-- 
+  
 User Story 9: Enter Marks
 - Given: The teacher has logged into the system.
 - When: The teacher enters students' subject-wise marks.

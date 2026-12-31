@@ -74,7 +74,7 @@ User Story 6: Update Student Details
 - When: The admin updates the student details.
 -Then: The system should save the updated information.
 
-User Story 7: Delete Student
+User Story 7: Delete Student 
 -Given: A student record exists in the system.
 -When: The admin selects the delete option.
 -Then: The system should remove the selected student record after confirmation.

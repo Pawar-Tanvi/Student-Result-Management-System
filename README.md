@@ -33,14 +33,14 @@ The Student Result Management System is a desktop-based application developed us
 
 ## User Stories
 
-Us1: As an admin, I want to log in securely so that I can access and manage the system.
-Us2: As an admin, I want to add, update, and delete student records so that student information remains accurate.
-Us3: As an admin, I want to publish examination results so that students can view their results online.
-Us4: As a student, I want to log in using my username and password so that I can access my account.
-Us5: As a student, I want to view my examination results online so that I do not need to visit the college.
-Us6: As a teacher, I want to log in to the system so that I can manage students' marks.
-Us7: As a teacher, I want to enter subject-wise marks so that students' examination performance can be recorded.
-Us8: As a teacher, I want to update incorrect marks so that student results remain accurate.
+- Us1: As an admin, I want to log in securely so that I can access and manage the system.
+- Us2: As an admin, I want to add, update, and delete student records so that student information remains accurate.
+- Us3: As an admin, I want to publish examination results so that students can view their results online.
+- Us4: As a student, I want to log in using my username and password so that I can access my account.
+- Us5: As a student, I want to view my examination results online so that I do not need to visit the college.
+- Us6: As a teacher, I want to log in to the system so that I can manage students' marks.
+- Us7: As a teacher, I want to enter subject-wise marks so that students' examination performance can be recorded.
+- Us8: As a teacher, I want to update incorrect marks so that student results remain accurate.
 
 ## Acceptance Criteria 
 
